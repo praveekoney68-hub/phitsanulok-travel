@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>พระราชวังจันทน์ | Phitsanulok Travel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Tahoma", sans-serif;
+            background-color: #f5f7f5;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* เมนูด้านบน */
+        header {
+            background-color: #145c45;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4b13e;
+        }
+
+        /* ภาพส่วนหัว */
+        .hero {
+            background:
+                linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+                url("w.jpg");
+
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* เนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .content-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.08);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #145c45;
+            font-size: 25px;
+            margin-bottom: 15px;
+            border-left: 5px solid #e8a32e;
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* รูปภาพหลัก */
+        .main-image {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .main-image img {
+            width: 80%;
+            max-width: 700px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* แกลเลอรี */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* รายการ */
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li b {
+            color: #145c45;
+        }
+
+        /* ปุ่มกลับ */
+        .back {
+            display: inline-block;
+            background: #e8a32e;
+            color: #222;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .back:hover {
+            background: #145c45;
+            color: white;
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            background: #145c45;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        /* รองรับโทรศัพท์ */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .main-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .content-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนูด้านบน -->
+    <header>
+        <div class="logo">🌿 Phitsanulok Travel</div>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#places">สถานที่ท่องเที่ยว</a>
+            <a href="index.html#about">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+
+    <!-- ส่วนหัว -->
+    <section class="hero">
+        <div>
+            <h1>พระราชวังจันทน์</h1>
+            <p>ย้อนรอยประวัติศาสตร์สถานที่พระราชสมภพสมเด็จพระนเรศวรมหาราช</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- แนะนำสถานที่ -->
+        <section class="content-box">
+
+            <div class="main-image">
+                <img src="k.jpg" alt="พระราชวังจันทน์">
+            </div>
+
+            <h2>แนะนำสถานที่ท่องเที่ยว</h2>
+
+            <p>
+                พระราชวังจันทน์เป็นโบราณสถานสำคัญของจังหวัดพิษณุโลกตั้งอยู่ริมแม่น้ำน่านทางฝั่งตะวันตกในอำเภอเมืองพิษณุโลกสถานที่แห่งนี้มีความสำคัญทางประวัติศาสตร์อย่างมาก
+                เนื่องจากเป็นสถานที่พระราชสมภพของสมเด็จพระนเรศวรมหาราช
+                และเคยเป็นที่ประทับของพระองค์ในอดีต
+            </p>
+
+            <p>
+                ปัจจุบันพระราชวังจันทน์เป็นแหล่งเรียนรู้ทางประวัติศาสตร์ที่เปิดโอกาสให้นักท่องเที่ยวและประชาชนทั่วไปได้ศึกษา
+                เรื่องราวความเป็นมาของเมืองพิษณุโลกรวมถึงประวัติศาสตร์ในสมัยกรุงศรีอยุธยา
+            </p>
+
+        </section>
+
+        <!-- ประวัติ -->
+        <section class="content-box">
+
+            <h2>ประวัติความเป็นมา</h2>
+
+            <p>
+                พระราชวังจันทน์เป็นพระราชวังโบราณที่มีประวัติความเป็นมายาวนานมีหลักฐานทางโบราณคดีที่แสดงให้เห็นว่าพื้นที่แห่งนี้เคยเป็นสถานที่สำคัญของเมืองพิษณุโลกตั้งแต่ช่วงปลายสมัยสุโขทัยต่อเนื่องมาถึงสมัยกรุงศรีอยุธยา
+            </p>
+
+            <p>
+                ในอดีตเมืองพิษณุโลกเป็นเมืองยุทธศาสตร์ที่สำคัญเนื่องจากมีตำแหน่งเป็นเมืองหน้าด่านทางตอนเหนือของกรุงศรีอยุธยาพระราชวังจันทน์จึงเป็นสถานที่ประทับของพระมหากษัตริย์
+                และเจ้านายบางพระองค์
+            </p>
+
+            <p>
+             ต่อมากรมศิลปากรได้ดำเนินการสำรวจและขุดค้นทางโบราณคดีทำให้พบหลักฐานแนวกำแพงพระราชวังประตูพระราชวังและฐานอาคารโบราณซึ่งช่วยให้เข้าใจรูปแบบของพระราชวังในอดีตมากขึ้น
+            </p>
+
+        </section>
+
+        <!-- สมเด็จพระนเรศวร -->
+        <section class="content-box">
+
+            <h2>สถานที่พระราชสมภพสมเด็จพระนเรศวรมหาราช</h2>
+
+            <div class="main-image">
+            </div>
+
+            <p>
+                พระราชวังจันทน์มีความสำคัญอย่างยิ่งต่อประวัติศาสตร์ไทยเนื่องจากเป็นสถานที่พระราชสมภพของสมเด็จพระนเรศวรมหาราชพระมหากษัตริย์ผู้ทรงมีบทบาทสำคัญในการกอบกู้เอกราชของชาติไทย
+            </p>
+
+            <p>
+                พระองค์เคยประทับอยู่ที่เมืองพิษณุโลกในช่วงที่ทรงดำรงตำแหน่งอุปราชทำให้พระราชวังจันทน์เป็นสถานที่ที่เกี่ยวข้องกับพระราชประวัติและเรื่องราวทางประวัติศาสตร์ที่สำคัญของประเทศไทย
+            </p>
+
+        </section>
+
+        <!-- สถานที่สำคัญ -->
+        <section class="content-box">
+
+            <h2>สถานที่สำคัญภายในบริเวณพระราชวังจันทน์</h2>
+
+            <p>
+                ภายในบริเวณพระราชวังจันทน์มีสถานที่สำคัญ
+                ที่เกี่ยวข้องกับประวัติศาสตร์และการเรียนรู้หลายแห่ง
+            </p>
+
+            <div class="gallery">
+                <img src="t.jpg" alt="โบราณสถานพระราชวังจันทน์">
+                <img src="8.jpg" alt="ศาลสมเด็จพระนเรศวรมหาราช">
+                <img src="k.jpg" alt="ศูนย์ประวัติศาสตร์พระราชวังจันทน์">
+            </div>
+
+            <ul>
+                <li>
+                    <b>ศาลสมเด็จพระนเรศวรมหาราช</b>
+                    เป็นสถานที่ประดิษฐานพระบรมราชานุสาวรีย์
+                    เพื่อรำลึกถึงพระเกียรติคุณของพระองค์
+                </li>
+
+                <li>
+                    <b>แนวกำแพงพระราชวัง</b>
+                    เป็นหลักฐานทางโบราณคดีที่แสดงถึงขอบเขตของพระราชวังในอดีต
+                </li>
+
+                <li>
+                    <b>เนินฐานพระราชวัง</b>
+                    เป็นบริเวณที่พบหลักฐานฐานอาคารโบราณ
+                    ซึ่งช่วยให้ศึกษารูปแบบของพระราชวังได้
+                </li>
+
+                <li>
+                    <b>ศูนย์ประวัติศาสตร์พระราชวังจันทน์</b>
+                    เป็นแหล่งจัดแสดงข้อมูลเกี่ยวกับประวัติศาสตร์เมืองพิษณุโลก
+                    และพระราชประวัติของสมเด็จพระนเรศวรมหาราช
+                </li>
+
+                <li>
+                    <b>สระสองห้อง</b>
+                    เป็นแหล่งน้ำโบราณที่มีความเกี่ยวข้องกับพื้นที่พระราชวังจันทน์
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- ความสำคัญ -->
+        <section class="content-box">
+
+            <h2>ความสำคัญต่อจังหวัดพิษณุโลก</h2>
+
+            <p>
+                พระราชวังจันทน์เป็นสถานที่ที่สะท้อนให้เห็นถึงความรุ่งเรืองและความสำคัญของเมืองพิษณุโลกในอดีตอีกทั้งยังเป็นแหล่งเรียนรู้ประวัติศาสตร์ที่มีคุณค่าสำหรับนักเรียนนักศึกษาและนักท่องเที่ยว
+            </p>
+
+            <p>
+                นอกจากนี้ยังเป็นสถานที่ที่ช่วยส่งเสริมการท่องเที่ยวเชิงประวัติศาสตร์
+                และสร้างความภาคภูมิใจให้แก่ชาวจังหวัดพิษณุโลก
+                เนื่องจากเป็นสถานที่ที่เกี่ยวข้องกับสมเด็จพระนเรศวรมหาราช
+                พระมหากษัตริย์ผู้ทรงมีความสำคัญต่อประวัติศาสตร์ชาติไทย
+            </p>
+
+        </section>
+
+        <!-- สรุป -->
+        <section class="content-box">
+
+            <h2>ข้อมูลสำหรับนักท่องเที่ยว</h2>
+
+            <ul>
+                <li><b>สถานที่ตั้ง:</b> ตำบลในเมือง อำเภอเมือง จังหวัดพิษณุโลก</li>
+                <li><b>ประเภท:</b> แหล่งท่องเที่ยวเชิงประวัติศาสตร์</li>
+                <li><b>จุดเด่น:</b> สถานที่พระราชสมภพสมเด็จพระนเรศวรมหาราช</li>
+                <li><b>กิจกรรม:</b> ศึกษาประวัติศาสตร์เยี่ยมชมโบราณสถานและสักการะศาลสมเด็จพระนเรศวรมหาราช</li>
+            </ul>
+
+            <center>
+                <a href="index.html" class="back">← กลับหน้าหลัก</a>
+            </center>
+
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้าย -->
+    <footer>
+        <p>🌿 Phitsanulok Travel</p>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวจังหวัดพิษณุโลก</p>
+    </footer>
+
+</body>
+
+</html>

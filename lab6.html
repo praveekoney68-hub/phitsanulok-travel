@@ -1,0 +1,398 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>น้ำตกชาติตระการ | Phitsanulok Travel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Tahoma", sans-serif;
+            background-color: #f5f7f5;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        header {
+            background-color: #145c45;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4b13e;
+        }
+
+        /* ภาพส่วนหัว */
+        .hero {
+            background-image:
+                linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url("p.jpeg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 400px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* เนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .content-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #145c45;
+            font-size: 25px;
+            margin-bottom: 15px;
+            border-left: 5px solid #e8a32e;
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* รูปภาพ */
+        .main-image {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .main-image img {
+            width: 80%;
+            max-width: 700px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li b {
+            color: #145c45;
+        }
+
+        /* ปุ่มกลับ */
+        .back {
+            display: inline-block;
+            background: #e8a32e;
+            color: #222;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .back:hover {
+            background: #145c45;
+            color: white;
+        }
+
+        footer {
+            background: #145c45;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        /* รองรับโทรศัพท์ */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .main-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .content-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนูด้านบน -->
+    <header>
+        <div class="logo">🌿 Phitsanulok Travel</div>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#places">สถานที่ท่องเที่ยว</a>
+            <a href="index.html#about">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+
+    <!-- ส่วนหัว -->
+    <section class="hero">
+        <div>
+            <h1>น้ำตกชาติตระการ</h1>
+            <p>สัมผัสความงดงามของน้ำตกเจ็ดชั้น ท่ามกลางธรรมชาติอันอุดมสมบูรณ์</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- แนะนำสถานที่ -->
+        <section class="content-box">
+
+            <div class="main-image">
+                <img src="66.jpg" alt="น้ำตกชาติตระการ">
+            </div>
+
+            <h2>แนะนำสถานที่ท่องเที่ยว</h2>
+
+            <p>
+                น้ำตกชาติตระการ หรือที่ชาวบ้านเรียกว่า น้ำตกปากรอง
+                ตั้งอยู่ในอำเภอชาติตระการ จังหวัดพิษณุโลก
+                เป็นน้ำตกที่มีความสวยงามและมีชื่อเสียงของจังหวัด
+                มีลักษณะเป็นน้ำตกทั้งหมด 7 ชั้น
+                แต่ละชั้นมีความสวยงามแตกต่างกันออกไป
+            </p>
+
+            <p>
+                บริเวณโดยรอบเต็มไปด้วยป่าไม้และธรรมชาติที่อุดมสมบูรณ์
+                เหมาะสำหรับผู้ที่ชื่นชอบการเดินชมธรรมชาติ
+                พักผ่อน และถ่ายภาพทิวทัศน์
+            </p>
+
+        </section>
+
+        <!-- ประวัติ -->
+        <section class="content-box">
+
+            <h2>ประวัติความเป็นมา</h2>
+
+            <p>
+                อุทยานแห่งชาติน้ำตกชาติตระการได้รับการประกาศ
+                เป็นอุทยานแห่งชาติเมื่อวันที่ 2 พฤศจิกายน พ.ศ. 2530
+                นับเป็นอุทยานแห่งชาติลำดับที่55ของประเทศไทย
+            </p>
+
+            <p>
+                พื้นที่อุทยานมีภูเขาสูงสลับซับซ้อนและป่าไม้ที่อุดมสมบูรณ์
+                เป็นแหล่งต้นน้ำของลำธารหลายสาย
+                จึงมีความสำคัญทั้งด้านธรรมชาติและระบบนิเวศ
+            </p>
+
+        </section>
+
+        <!-- น้ำตก 7 ชั้น -->
+        <section class="content-box">
+
+            <h2>ความงดงามของน้ำตกทั้ง 7 ชั้น</h2>
+
+            <div class="main-image">
+                <img src="waterfall.jpg" alt="น้ำตกชาติตระการทั้งเจ็ดชั้น">
+            </div>
+
+            <p>
+                น้ำตกชาติตระการมีทั้งหมด 7 ชั้น
+                โดยแต่ละชั้นตั้งชื่อตามธิดาของท้าวสามล
+                ในวรรณคดีเรื่องสังข์ทอง ได้แก่
+            </p>
+
+            <ul>
+                <li><b>ชั้นที่ 1 มะลิวัลย์</b> มีแอ่งน้ำขนาดใหญ่และหาดทรายเล็ก ๆ</li>
+                <li><b>ชั้นที่ 2 กรรณิการ์</b> เป็นชั้นน้ำตกที่มีธรรมชาติร่มรื่น</li>
+                <li><b>ชั้นที่ 3 การะเกด</b> มีน้ำตกไหลจากหน้าผาสูงประมาณ 10 เมตร</li>
+                <li><b>ชั้นที่ 4 ยี่สุ่นเทศ</b> มีม่านน้ำกว้างและแอ่งน้ำขนาดใหญ่</li>
+                <li><b>ชั้นที่ 5 เกศเมือง</b> มีสายน้ำไหลลดหลั่นตามโขดหิน</li>
+                <li><b>ชั้นที่ 6 เรืองยศ</b> เป็นน้ำตกขนาดเล็กท่ามกลางธรรมชาติ</li>
+                <li><b>ชั้นที่ 7 รจนา</b> เป็นชั้นสุดท้ายของเส้นทางน้ำตก</li>
+            </ul>
+
+            <p>
+                ระยะทางเดินจากชั้นที่ 1 ถึงชั้นที่ 7
+                ประมาณ 1,220 เมตร
+            </p>
+
+        </section>
+
+        <!-- สถานที่น่าสนใจ -->
+        <section class="content-box">
+
+            <h2>สถานที่ท่องเที่ยวที่น่าสนใจภายในอุทยาน</h2>
+
+            <div class="gallery">
+                <img src="44.jpg" alt="ผาแดง">
+                <img src="99.jpg" alt="น้ำตกนาจาน">
+                <img src="oo.jpg" alt="ผากระดานเลข">
+            </div>
+
+            <ul>
+                <li>
+                    <b>ผาแดง</b>
+                    หน้าผาหินทรายสีแดงที่เกิดจากการผุกร่อนตามธรรมชาติ
+                    เป็นจุดชมวิวที่สวยงาม
+                </li>
+
+                <li>
+                    <b>น้ำตกนาจาน</b>
+                    น้ำตกที่มีหลายชั้น ตั้งอยู่ท่ามกลางป่าไม้
+                    เหมาะสำหรับผู้ที่ชื่นชอบการเดินป่า
+                </li>
+
+                <li>
+                    <b>ผากระดานเลข</b>
+                    แหล่งภาพแกะสลักบนแผ่นหิน
+                    ซึ่งเป็นหลักฐานที่เกี่ยวข้องกับมนุษย์ในอดีต
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- ความสำคัญ -->
+        <section class="content-box">
+
+            <h2>ความสำคัญต่อจังหวัดพิษณุโลก</h2>
+
+            <p>
+                น้ำตกชาติตระการเป็นแหล่งท่องเที่ยวทางธรรมชาติ
+                ที่ช่วยส่งเสริมการท่องเที่ยวของจังหวัดพิษณุโลก
+                และเป็นแหล่งเรียนรู้เกี่ยวกับป่าไม้และระบบนิเวศ
+            </p>
+
+            <p>
+                นอกจากนี้ยังช่วยสร้างรายได้ให้แก่ชุมชนในพื้นที่จากการท่องเที่ยวและการให้บริการแก่นักท่องเที่ยวรวมถึงช่วยกระตุ้นให้เกิดการอนุรักษ์ทรัพยากรธรรมชาติ
+            </p>
+
+        </section>
+
+        <!-- ข้อมูลนักท่องเที่ยว -->
+        <section class="content-box">
+
+            <h2>ข้อมูลสำหรับนักท่องเที่ยว</h2>
+
+            <ul>
+                <li><b>สถานที่ตั้ง:</b> บ้านปากรอง ตำบลชาติตระการ อำเภอชาติตระการ จังหวัดพิษณุโลก</li>
+                <li><b>ประเภท:</b> อุทยานแห่งชาติและแหล่งท่องเที่ยวทางธรรมชาติ</li>
+                <li><b>จุดเด่น:</b> น้ำตก 7 ชั้น และป่าไม้ที่อุดมสมบูรณ์</li>
+                <li><b>กิจกรรม:</b> เดินชมธรรมชาติ ถ่ายภาพ และพักผ่อน</li>
+                <li><b>ระยะทางเดิน:</b> ประมาณ 1,220 เมตร จากชั้นที่ 1 ถึงชั้นที่ 7</li>
+                <li><b>โทรศัพท์:</b> 055-906-522</li>
+            </ul>
+
+            <p>
+                ควรสวมรองเท้าที่เหมาะกับการเดินป่า
+                และระมัดระวังพื้นหินลื่นบริเวณน้ำตก
+            </p>
+
+            <center>
+                <a href="index.html" class="back">← กลับหน้าหลัก</a>
+            </center>
+
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้าย -->
+    <footer>
+        <p>🌿 Phitsanulok Travel</p>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวจังหวัดพิษณุโลก</p>
+    </footer>
+
+</body>
+</html>

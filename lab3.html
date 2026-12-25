@@ -1,0 +1,407 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เนินมะปราง | Phitsanulok Travel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Tahoma", sans-serif;
+            background-color: #f5f7f5;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* เมนูด้านบน */
+        header {
+            background-color: #145c45;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4b13e;
+        }
+
+        /* ภาพส่วนหัว */
+        .hero {
+            background-image:
+                linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url("d.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 400px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* เนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .content-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #145c45;
+            font-size: 25px;
+            margin-bottom: 15px;
+            border-left: 5px solid #e8a32e;
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* รูปภาพหลัก */
+        .main-image {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .main-image img {
+            width: 80%;
+            max-width: 700px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* แกลเลอรี */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* รายการ */
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li b {
+            color: #145c45;
+        }
+
+        /* ปุ่มกลับ */
+        .back {
+            display: inline-block;
+            background: #e8a32e;
+            color: #222;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .back:hover {
+            background: #145c45;
+            color: white;
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            background: #145c45;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        /* รองรับโทรศัพท์ */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .main-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .content-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนูด้านบน -->
+    <header>
+        <div class="logo">🌿 Phitsanulok Travel</div>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#places">สถานที่ท่องเที่ยว</a>
+            <a href="index.html#about">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+
+    <!-- ส่วนหัว -->
+    <section class="hero">
+        <div>
+            <h1>เนินมะปราง</h1>
+            <p>สัมผัสธรรมชาติ ภูเขาหินปูน และทะเลหมอกแห่งเมืองพิษณุโลก</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- แนะนำสถานที่ -->
+        <section class="content-box">
+
+            <div class="main-image">
+                <img src="d.jpg" alt="ธรรมชาติเนินมะปราง">
+            </div>
+
+            <h2>แนะนำสถานที่ท่องเที่ยว</h2>
+
+            <p>
+                เนินมะปรางเป็นอำเภอหนึ่งของจังหวัดพิษณุโลกที่มีชื่อเสียงด้านการท่องเที่ยวทางธรรมชาติมีภูเขาหินปูนขนาดใหญ่เรียงรายสลับซับซ้อนท่ามกลางทุ่งนาและพื้นที่เกษตรกรรมสีเขียวทำให้มีทัศนียภาพที่สวยงามและเป็นเอกลักษณ์
+            </p>
+
+            <p>
+                นักท่องเที่ยวสามารถสัมผัสบรรยากาศธรรมชาติชมวิวภูเขาถ่ายภาพทุ่งนาพักผ่อนในโฮมสเตย์และชมฝูงค้างคาวที่บินออกจากถ้ำในช่วงเย็นเนินมะปรางจึงเป็นจุดหมายที่เหมาะสำหรับผู้ที่ชื่นชอบการท่องเที่ยวแบบสงบและใกล้ชิดธรรมชาติ
+            </p>
+
+        </section>
+
+        <!-- ประวัติ -->
+        <section class="content-box">
+
+            <h2>ความเป็นมาของอำเภอเนินมะปราง</h2>
+
+            <p>
+                อำเภอเนินมะปรางตั้งอยู่ทางตอนใต้ของจังหวัดพิษณุโลกมีลักษณะภูมิประเทศที่หลากหลายทั้งพื้นที่ราบพื้นที่เกษตรกรรมมป่าไม้และภูเขาหินปูนซึ่งเป็นทรัพยากรธรรมชาติที่สำคัญของพื้นที่
+            </p>
+
+            <p>
+                ในอดีตพื้นที่แห่งนี้มีความอุดมสมบูรณ์ทางธรรมชาติประชาชนส่วนใหญ่ประกอบอาชีพเกษตรกรรมเช่นการทำนาและการทำสวนผลไม้ต่อมาได้มีการพัฒนาการท่องเที่ยวชุมชนทำให้เนินมะปรางกลายเป็นแหล่งท่องเที่ยวที่ได้รับความสนใจ
+                จากนักท่องเที่ยวที่ต้องการสัมผัสวิถีชีวิตและธรรมชาติ
+            </p>
+
+        </section>
+
+        <!-- ภูเขาหินปูน -->
+        <section class="content-box">
+
+            <h2>ภูเขาหินปูนบ้านมุง ความมหัศจรรย์ของธรรมชาติ</h2>
+
+            <div class="main-image">
+                <img src="5.jpg"white="300" height="200" alt="ภูเขาหินปูนบ้านมุง">
+            </div>
+
+            <p>
+                ภูเขาหินปูนบ้านมุงเป็นจุดเด่นสำคัญของอำเภอเนินมะปรางมีลักษณะเป็นภูเขาสูงใหญ่ที่มีรูปร่างแปลกตาเรียงตัวอยู่ท่ามกลางพื้นที่สีเขียวและทุ่งนาทำให้เกิดทัศนียภาพที่สวยงามราวกับภาพวาด
+            </p>
+
+            <p>
+                บริเวณนี้เหมาะสำหรับการชมวิวถ่ายภาพและศึกษาธรรมชาติโดยเฉพาะในช่วงเช้าที่อาจได้พบกับสายหมอกปกคลุมบริเวณภูเขาและในช่วงเย็นสามารถชมฝูงค้างคาวบินออกจากถ้ำได้
+            </p>
+
+        </section>
+
+        <!-- จุดชมวิว -->
+        <section class="content-box">
+
+            <h2>จุดชมวิวและสถานที่ท่องเที่ยวที่น่าสนใจ</h2>
+
+            <p>
+                เนินมะปรางมีสถานที่ท่องเที่ยวทางธรรมชาติหลายแห่ง
+                ที่เหมาะสำหรับการพักผ่อนและถ่ายภาพ
+            </p>
+
+            <div class="gallery">
+                <img src="5.jpg" alt="จุดชมวิวเนินมะปราง">
+                <img src="1.jpg" alt="ต้นไม้รูปหัวใจบ้านรักไทย">
+                <img src="7.jpg" alt="ฝูงค้างคาวบ้านมุง">
+            </div>
+
+            <ul>
+                <li>
+                    <b>จุดชมวิวบ้านรักไทย</b>
+                    เป็นจุดชมวิวธรรมชาติที่สามารถมองเห็นภูเขา
+                    และทิวทัศน์ของพื้นที่โดยรอบได้อย่างสวยงาม
+                </li>
+
+                <li>
+                    <b>ต้นไม้รูปหัวใจ</b>
+                    จุดถ่ายภาพยอดนิยมที่บ้านรักไทย
+                    มีชิงช้าบนต้นไม้สำหรับชมวิวธรรมชาติ
+                </li>
+
+                <li>
+                    <b>จุดชมวิวค้างคาวบ้านมุง</b>
+                    เป็นสถานที่ชมฝูงค้างคาวจำนวนมาก
+                    ที่บินออกจากถ้ำในช่วงเย็น
+                </li>
+
+                <li>
+                    <b>ภูเขาหินปูนบ้านมุง</b>
+                    เป็นเอกลักษณ์ของเนินมะปราง
+                    มีทิวเขาสูงใหญ่และธรรมชาติที่สวยงาม
+                </li>
+
+                <li>
+                    <b>น้ำตกขุนห้วยเทิน</b>
+                    เป็นน้ำตกท่ามกลางธรรมชาติ
+                    เหมาะสำหรับผู้ที่ชื่นชอบการท่องเที่ยวเชิงธรรมชาติ
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- วิถีชีวิต -->
+        <section class="content-box">
+
+            <h2>วิถีชีวิตและธรรมชาติของชุมชน</h2>
+
+            <div class="main-image">
+            </div>
+
+            <p>
+                นอกจากความสวยงามของภูเขาหินปูนแล้วเนินมะปรางยังมีวิถีชีวิตชุมชนที่เรียบง่ายประชาชนในพื้นที่ส่วนใหญ่ประกอบอาชีพเกษตรกรรมมีทั้งทุ่งนาสวนผลไม้และพื้นที่เพาะปลูก
+            </p>
+
+            <p>
+                นักท่องเที่ยวสามารถเรียนรู้วิถีชีวิตของคนในชุมชนชิมอาหารพื้นบ้านเลือกซื้อผลผลิตทางการเกษตรและพักผ่อนในที่พักหรือโฮมสเตย์เพื่อสัมผัสบรรยากาศธรรมชาติอย่างใกล้ชิด
+            </p>
+
+        </section>
+
+        <!-- ความสำคัญ -->
+        <section class="content-box">
+
+            <h2>ความสำคัญต่อจังหวัดพิษณุโลก</h2>
+
+            <p>
+                เนินมะปรางเป็นแหล่งท่องเที่ยวทางธรรมชาติที่สำคัญของจังหวัดพิษณุโลกมีทรัพยากรธรรมชาติที่โดดเด่นทั้งภูเขาหินปูนถ้ำน้ำตกและทัศนียภาพของทุ่งนาซึ่งช่วยดึงดูดนักท่องเที่ยวให้เดินทางเข้ามาเยี่ยมชม
+            </p>
+
+            <p>
+                การท่องเที่ยวยังช่วยสร้างรายได้ให้แก่ประชาชนในชุมชนทั้งด้านที่พักร้านอาหารการจำหน่ายสินค้าเกษตรและกิจกรรมท่องเที่ยวชุมชนทำให้เกิดการส่งเสริมเศรษฐกิจและการอนุรักษ์ธรรมชาติควบคู่กันไป
+            </p>
+
+        </section>
+
+        <!-- ข้อมูลนักท่องเที่ยว -->
+        <section class="content-box">
+
+            <h2>ข้อมูลสำหรับนักท่องเที่ยว</h2>
+
+            <ul>
+                <li><b>สถานที่ตั้ง:</b> อำเภอเนินมะปราง จังหวัดพิษณุโลก</li>
+                <li><b>ประเภท:</b> แหล่งท่องเที่ยวทางธรรมชาติ</li>
+                <li><b>จุดเด่น:</b> ภูเขาหินปูน ทุ่งนา และฝูงค้างคาว</li>
+                <li><b>กิจกรรม:</b> ชมวิว ถ่ายภาพ เดินชมธรรมชาติ และพักโฮมสเตย์</li>
+                <li><b>ช่วงเวลาที่แนะนำ:</b> ช่วงเช้าและช่วงเย็น</li>
+            </ul>
+
+            <center>
+                <a href="index.html" class="back">← กลับหน้าหลัก</a>
+            </center>
+
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้าย -->
+    <footer>
+        <p>🌿 Phitsanulok Travel</p>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวจังหวัดพิษณุโลก</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ภูหินร่องกล้า | Phitsanulok Travel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Tahoma", sans-serif;
+            background-color: #f5f7f5;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* เมนูด้านบน */
+        header {
+            background-color: #145c45;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4b13e;
+        }
+
+        /* ภาพส่วนหัว */
+        .hero {
+            background-image:
+                linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url("77.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 400px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* เนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .content-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #145c45;
+            font-size: 25px;
+            margin-bottom: 15px;
+            border-left: 5px solid #e8a32e;
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* รูปภาพหลัก */
+        .main-image {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .main-image img {
+            width: 80%;
+            max-width: 700px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* แกลเลอรี */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* รายการ */
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li b {
+            color: #145c45;
+        }
+
+        /* ปุ่มกลับ */
+        .back {
+            display: inline-block;
+            background: #e8a32e;
+            color: #222;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .back:hover {
+            background: #145c45;
+            color: white;
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            background: #145c45;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        /* รองรับโทรศัพท์ */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .main-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .content-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนูด้านบน -->
+    <header>
+        <div class="logo">🌿 Phitsanulok Travel</div>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#places">สถานที่ท่องเที่ยว</a>
+            <a href="index.html#about">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+
+    <!-- ส่วนหัว -->
+    <section class="hero">
+        <div>
+            <h1>อุทยานแห่งชาติภูหินร่องกล้า</h1>
+            <p>สัมผัสธรรมชาติอันงดงาม และเรียนรู้ประวัติศาสตร์บนผืนป่าแห่งขุนเขา</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- แนะนำสถานที่ -->
+        <section class="content-box">
+
+            <div class="main-image">
+                <img src="s.jpg" alt="อุทยานแห่งชาติภูหินร่องกล้า">
+            </div>
+
+            <h2>แนะนำสถานที่ท่องเที่ยว</h2>
+
+            <p>
+                อุทยานแห่งชาติภูหินร่องกล้าเป็นสถานที่ท่องเที่ยวทางธรรมชาติและประวัติศาสตร์ที่สำคัญของจังหวัดพิษณุโลกตั้งอยู่บริเวณรอยต่อของสามจังหวัด ได้แก่ พิษณุโลก
+                เพชรบูรณ์และเลยมีพื้นที่ภูเขาป่าไม้และธรรมชาติที่มีความสวยงามเป็นเอกลักษณ์
+            </p>
+
+            <p>
+                สถานที่แห่งนี้มีจุดเด่นทั้งด้านธรรมชาติและประวัติศาสตร์เช่น ลานหินปุ่ม ผาชูธง ลานหินแตก และโรงเรียนการเมืองการทหารนอกจากนี้ยังมีอากาศเย็นสบายและมีหมอกปกคลุมในบางช่วงจึงเป็นจุดหมายยอดนิยมของนักท่องเที่ยวที่ชื่นชอบธรรมชาติ
+            </p>
+
+        </section>
+
+        <!-- ประวัติ -->
+        <section class="content-box">
+
+            <h2>ประวัติความเป็นมา</h2>
+
+            <p>
+                ภูหินร่องกล้าเป็นพื้นที่ที่มีความสำคัญทางประวัติศาสตร์เนื่องจากในอดีตเคยเป็นฐานที่มั่นและพื้นที่ปฏิบัติการของพรรคคอมมิวนิสต์แห่งประเทศไทยโดยมีเรื่องราวเกี่ยวข้องกับความขัดแย้งและการสู้รบ
+                ระหว่างฝ่ายรัฐบาลกับพรรคคอมมิวนิสต์
+            </p>
+
+            <p>
+                ภายในพื้นที่ยังคงมีหลักฐานทางประวัติศาสตร์หลงเหลืออยู่
+                เช่น โรงเรียนการเมืองการทหาร กังหันน้ำ
+                สำนักอำนาจรัฐ และสถานที่หลบภัย
+                ซึ่งช่วยให้คนรุ่นหลังได้เรียนรู้เรื่องราวในอดีต
+            </p>
+
+            <p>
+                ต่อมาเมื่อสถานการณ์ความขัดแย้งคลี่คลายลง
+                พื้นที่แห่งนี้ได้รับการพัฒนาและประกาศเป็นอุทยานแห่งชาติ
+                เมื่อวันที่ 26 กรกฎาคม พ.ศ. 2527
+                ปัจจุบันกลายเป็นแหล่งท่องเที่ยวและแหล่งเรียนรู้
+                ทางประวัติศาสตร์ที่สำคัญของประเทศไทย
+            </p>
+
+        </section>
+
+        <!-- ลานหินปุ่ม -->
+        <section class="content-box">
+
+            <h2>ลานหินปุ่ม ความมหัศจรรย์ทางธรรมชาติ</h2>
+
+            <div class="main-image">
+                <img src="55.jpg" alt="ลานหินปุ่ม">
+            </div>
+
+            <p>
+                ลานหินปุ่มเป็นหนึ่งในจุดท่องเที่ยวที่มีชื่อเสียงของอุทยานแห่งชาติภูหินร่องกล้ามีลักษณะเป็นลานหินที่มีปุ่มหินขนาดเล็กเรียงตัวอยู่บนพื้นหินอย่างแปลกตาเกิดจากกระบวนการผุพังและกัดกร่อนตามธรรมชาติ
+            </p>
+
+            <p>
+                บริเวณลานหินปุ่มตั้งอยู่ริมหน้าผาสามารถมองเห็นทิวทัศน์ของภูเขาและป่าไม้ได้อย่างกว้างไกลโดยเฉพาะช่วงที่อากาศดีจะมีบรรยากาศสวยงามเหมาะสำหรับการถ่ายภาพและชมธรรมชาติ
+            </p>
+
+        </section>
+
+        <!-- ผาชูธง -->
+        <section class="content-box">
+
+            <h2>ผาชูธง จุดชมวิวทิวทัศน์อันสวยงาม</h2>
+
+            <div class="main-image">
+                <img src="88.jpg" alt="ผาชูธง">
+            </div>
+
+            <p>
+                ผาชูธงเป็นจุดชมวิวสำคัญของอุทยานแห่งชาติภูหินร่องกล้า
+                มีลักษณะเป็นหน้าผาสูง สามารถมองเห็นทิวทัศน์
+                ของภูเขาและผืนป่าโดยรอบได้อย่างสวยงาม
+            </p>
+
+            <p>
+                ในอดีตสถานที่แห่งนี้เคยเป็นจุดที่พรรคคอมมิวนิสต์ใช้ชูธงแดงรูปค้อนเคียวเพื่อแสดงถึงชัยชนะในการสู้รบจึงเป็นสถานที่ที่มีความสำคัญทั้งทางประวัติศาสตร์และการท่องเที่ยว
+            </p>
+
+        </section>
+        <!-- สถานที่อื่นๆ -->
+        <section class="content-box">
+
+            <h2>สถานที่ท่องเที่ยวที่น่าสนใจภายในอุทยาน</h2>
+
+            <p>
+                นอกจากสถานที่สำคัญที่กล่าวมาแล้ว
+                ภายในอุทยานแห่งชาติภูหินร่องกล้ายังมีแหล่งท่องเที่ยว
+                ทางธรรมชาติอีกหลายแห่ง
+            </p>
+
+            <div class="gallery">
+                <img src="55.jpg" alt="ลานหินแตก">
+                <img src="man.jpg" alt="น้ำตกหมันแดง">
+                <img src="lomlo.jpg" alt="ภูลมโล">
+            </div>
+
+            <ul>
+                <li>
+                    <b>ลานหินแตก</b>
+                    เป็นพื้นที่ที่มีรอยแยกของหินขนาดใหญ่
+                    เกิดจากการเคลื่อนตัวและการเปลี่ยนแปลงของเปลือกโลก
+                    มีลักษณะทางธรณีวิทยาที่น่าสนใจ
+                </li>
+
+                <li>
+                    <b>น้ำตกหมันแดง</b>
+                    เป็นน้ำตกที่ตั้งอยู่ท่ามกลางป่าไม้
+                    มีความสวยงามและมีธรรมชาติอุดมสมบูรณ์
+                </li>
+
+                <li>
+                    <b>ภูลมโล</b>
+                    เป็นแหล่งชมดอกนางพญาเสือโคร่ง
+                    ที่ได้รับความนิยมในช่วงฤดูหนาว
+                    เมื่อดอกไม้บานจะเกิดเป็นทิวทัศน์สีชมพูสวยงาม
+                </li>
+
+                <li>
+                    <b>กังหันน้ำ</b>
+                    เป็นสิ่งก่อสร้างทางประวัติศาสตร์
+                    ที่เคยใช้พลังงานจากน้ำในการขับเคลื่อนเครื่องตำข้าว
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- ความสำคัญ -->
+        <section class="content-box">
+
+            <h2>ความสำคัญต่อจังหวัดพิษณุโลก</h2>
+
+            <p>
+                อุทยานแห่งชาติภูหินร่องกล้าเป็นแหล่งท่องเที่ยวที่มีความสำคัญทั้งทางธรรมชาติและประวัติศาสตร์ช่วยส่งเสริมการท่องเที่ยวของจังหวัดพิษณุโลกและสร้างโอกาสในการเรียนรู้ให้แก่นักเรียน นักศึกษาและประชาชนทั่วไป
+            </p>
+
+            <p>
+                นอกจากนี้ยังช่วยสร้างรายได้ให้แก่ชุมชนโดยรอบจากการให้บริการที่พัก ร้านอาหาร และสินค้าท้องถิ่นรวมถึงช่วยส่งเสริมการอนุรักษ์ทรัพยากรธรรมชาติและวัฒนธรรมของชุมชน
+            </p>
+
+        </section>
+
+        <!-- ข้อมูลนักท่องเที่ยว -->
+        <section class="content-box">
+
+            <h2>ข้อมูลสำหรับนักท่องเที่ยว</h2>
+
+            <ul>
+                <li>
+                    <b>สถานที่ตั้ง:</b>
+                    ตำบลเนินเพิ่ม อำเภอนครไทย จังหวัดพิษณุโลก
+                </li>
+
+                <li>
+                    <b>ประเภท:</b>
+                    อุทยานแห่งชาติและแหล่งท่องเที่ยวทางประวัติศาสตร์
+                </li>
+
+                <li>
+                    <b>จุดเด่น:</b>
+                    ลานหินปุ่ม ผาชูธง ลานหินแตก และป่าไม้ธรรมชาติ
+                </li>
+
+                <li>
+                    <b>กิจกรรม:</b>
+                    เดินชมธรรมชาติ ถ่ายภาพ ชมวิว และศึกษาประวัติศาสตร์
+                </li>
+
+                <li>
+                    <b>ช่วงเวลาที่แนะนำ:</b>
+                    ฤดูหนาวเหมาะสำหรับสัมผัสอากาศเย็น
+                    และชมธรรมชาติ ส่วนฤดูฝนเหมาะสำหรับชมความเขียวขจี
+                </li>
+
+                <li>
+                    <b>การเดินทาง:</b>
+                    จากตัวเมืองพิษณุโลกใช้ทางหลวงหมายเลข 12
+                    ไปทางบ้านแยง จากนั้นใช้ทางหลวงหมายเลข 2013
+                    ผ่านอำเภอนครไทย และต่อทางหลวงหมายเลข 2331
+                    ไปยังอุทยานแห่งชาติ
+                </li>
+            </ul>
+
+            <center>
+                <a href="index.html" class="back">← กลับหน้าหลัก</a>
+            </center>
+
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้าย -->
+    <footer>
+        <p>🌿 Phitsanulok Travel</p>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวจังหวัดพิษณุโลก</p>
+    </footer>
+
+</body>
+</html>

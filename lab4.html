@@ -1,0 +1,436 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>น้ำตกแก่งซอง | Phitsanulok Travel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Tahoma", sans-serif;
+            background-color: #f5f7f5;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* เมนูด้านบน */
+        header {
+            background-color: #145c45;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4b13e;
+        }
+
+        /* ภาพส่วนหัว */
+        .hero {
+            background-image:
+                linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+                url("u.jpg");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 400px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* เนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .content-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #145c45;
+            font-size: 25px;
+            margin-bottom: 15px;
+            border-left: 5px solid #e8a32e;
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* รูปภาพหลัก */
+        .main-image {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .main-image img {
+            width: 80%;
+            max-width: 700px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* แกลเลอรี */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* รายการ */
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li b {
+            color: #145c45;
+        }
+
+        /* ปุ่มกลับ */
+        .back {
+            display: inline-block;
+            background: #e8a32e;
+            color: #222;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .back:hover {
+            background: #145c45;
+            color: white;
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            background: #145c45;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            text-align: center;
+            margin-bottom: 5px;
+        }
+
+        /* รองรับโทรศัพท์ */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .main-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .content-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนูด้านบน -->
+    <header>
+        <div class="logo">🌿 Phitsanulok Travel</div>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#places">สถานที่ท่องเที่ยว</a>
+            <a href="index.html#about">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+
+    <!-- ส่วนหัว -->
+    <section class="hero">
+        <div>
+            <h1>น้ำตกแก่งซอง</h1>
+            <p>สัมผัสความงดงามของสายน้ำและธรรมชาติแห่งลำน้ำเข็ก</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- แนะนำสถานที่ -->
+        <section class="content-box">
+
+            <div class="main-image">
+                <img src="u.jpg" alt="น้ำตกแก่งซอง">
+            </div>
+
+            <h2>แนะนำสถานที่ท่องเที่ยว</h2>
+
+            <p>
+                น้ำตกแก่งซอง เป็นสถานที่ท่องเที่ยวทางธรรมชาติที่มีชื่อเสียง
+                ของจังหวัดพิษณุโลก ตั้งอยู่ในตำบลแก่งโสภา
+                อำเภอวังทอง ริมทางหลวงหมายเลข 12
+                สายพิษณุโลก-หล่มสัก บริเวณกิโลเมตรที่ 45
+            </p>
+
+            <p>
+                น้ำตกแห่งนี้เกิดจากลำน้ำเข็กที่ไหลผ่านแนวหิน
+                และลดระดับลงจนเกิดเป็นธารน้ำที่มีลักษณะคล้ายน้ำตกขนาดใหญ่
+                มีทัศนียภาพสวยงาม เหมาะสำหรับการพักผ่อน
+                ชมธรรมชาติ และถ่ายภาพ
+            </p>
+
+        </section>
+
+        <!-- ประวัติ -->
+        <section class="content-box">
+
+            <h2>ความเป็นมาของน้ำตกแก่งซอง</h2>
+
+            <p>
+                น้ำตกแก่งซองเป็นแหล่งท่องเที่ยวทางธรรมชาติ
+                ที่มีความเกี่ยวข้องกับลำน้ำเข็ก ซึ่งเป็นลำน้ำสำคัญ
+                ของจังหวัดพิษณุโลก โดยสายน้ำไหลผ่านพื้นที่ที่มีโขดหิน
+                และเกิดการลดระดับของน้ำจนกลายเป็นแก่งและธารน้ำตก
+            </p>
+
+            <p>
+                บริเวณโดยรอบมีชุมชนและบ้านเรือนของประชาชนตั้งอยู่ริมลำน้ำทำให้สถานที่แห่งนี้มีบรรยากาศที่ผสมผสานระหว่างธรรมชาติและวิถีชีวิตของชาวบ้านในท้องถิ่น
+            </p>
+
+            <p>
+                ปัจจุบันน้ำตกแก่งซองเป็นจุดแวะพักผ่อนยอดนิยม
+                ของนักท่องเที่ยวที่เดินทางผ่านเส้นทางพิษณุโลก-หล่มสัก
+            </p>
+
+        </section>
+
+        <!-- ความสวยงาม -->
+        <section class="content-box">
+
+            <h2>ความสวยงามของสายน้ำและแก่งหิน</h2>
+
+            <div class="main-image">
+                <img src="g.jpg" alt="สายน้ำและแก่งหินน้ำตกแก่งซอง">
+            </div>
+
+            <p>
+                จุดเด่นของน้ำตกแก่งซองคือสายน้ำที่ไหลผ่านโขดหิน
+                เกิดเป็นชั้นน้ำและกระแสน้ำที่สวยงาม
+                โดยมีธรรมชาติและต้นไม้บริเวณริมฝั่งช่วยเพิ่มความร่มรื่น
+            </p>
+
+            <p>
+                ในช่วงฤดูฝนปริมาณน้ำจะเพิ่มสูงขึ้น
+                ทำให้กระแสน้ำไหลแรงและอาจมีสีขุ่น
+                ส่วนในช่วงฤดูหนาวและฤดูร้อน เมื่อน้ำลดระดับลง
+                น้ำมักจะใสขึ้น เหมาะสำหรับการชมวิวและพักผ่อน
+            </p>
+
+        </section>
+
+        <!-- สะพานแขวน -->
+        <section class="content-box">
+
+            <h2>สะพานแขวนและจุดชมวิว</h2>
+
+            <div class="main-image">
+                <img src="bridge.jpg" alt="สะพานแขวนบริเวณน้ำตกแก่งซอง">
+            </div>
+
+            <p>
+                อีกหนึ่งจุดที่น่าสนใจบริเวณน้ำตกแก่งซอง
+                คือสะพานแขวนที่ทอดข้ามลำน้ำเข็ก
+                ซึ่งนักท่องเที่ยวสามารถเดินชมทิวทัศน์ของสายน้ำ
+                และธรรมชาติโดยรอบได้
+            </p>
+
+            <p>
+                สะพานแห่งนี้ยังเป็นจุดถ่ายภาพที่ได้รับความสนใจ
+                เพราะสามารถมองเห็นลำน้ำและบรรยากาศของชุมชน
+                ที่ตั้งอยู่ริมสองฝั่งน้ำได้อย่างสวยงาม
+            </p>
+
+        </section>
+
+        <!-- กิจกรรม -->
+        <section class="content-box">
+
+            <h2>กิจกรรมท่องเที่ยวที่น่าสนใจ</h2>
+
+            <p>
+                น้ำตกแก่งซองและบริเวณลำน้ำเข็กมีกิจกรรม
+                ที่เหมาะสำหรับผู้ที่ชื่นชอบธรรมชาติและการผจญภัย
+            </p>
+
+            <div class="gallery">
+                <img src="relax.jpg" alt="พักผ่อนริมลำน้ำเข็ก">
+               <img src="33.jpg" alt="ธรรมชาติ">
+            </div>
+
+            <ul>
+                <li>
+                    <b>ล่องแก่งลำน้ำเข็ก</b>
+                    กิจกรรมผจญภัยที่ได้รับความนิยม
+                    เหมาะสำหรับผู้ที่ชื่นชอบความตื่นเต้น
+                    โดยมักจัดในช่วงฤดูน้ำหลาก
+                </li>
+
+                <li>
+                    <b>ชมธรรมชาติและถ่ายภาพ</b>
+                    เพลิดเพลินกับวิวสายน้ำ โขดหิน
+                    และธรรมชาติที่สวยงาม
+                </li>
+
+                <li>
+                    <b>พักผ่อนริมลำน้ำ</b>
+                    สามารถนั่งพักผ่อนและรับประทานอาหาร
+                    พร้อมชมบรรยากาศของสายน้ำ
+                </li>
+
+                <li>
+                    <b>เดินชมสะพานแขวน</b>
+                    ชมทิวทัศน์ของลำน้ำเข็ก
+                    และถ่ายภาพเก็บความประทับใจ
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- ความสำคัญ -->
+        <section class="content-box">
+
+            <h2>ความสำคัญต่อจังหวัดพิษณุโลก</h2>
+
+            <p>
+                น้ำตกแก่งซองเป็นแหล่งท่องเที่ยวทางธรรมชาติ
+                ที่ช่วยส่งเสริมการท่องเที่ยวของจังหวัดพิษณุโลก
+                และเป็นจุดหมายที่นักท่องเที่ยวสามารถเดินทางมาเยือนได้สะดวก
+                เนื่องจากตั้งอยู่ติดกับทางหลวงหมายเลข 12
+            </p>
+
+            <p>
+                การท่องเที่ยวบริเวณนี้ยังช่วยสร้างรายได้ให้กับประชาชนในชุมชน
+                ทั้งร้านอาหาร ร้านกาแฟ ที่พัก และผู้ให้บริการกิจกรรมล่องแก่ง
+                ทำให้เกิดการหมุนเวียนทางเศรษฐกิจในท้องถิ่น
+            </p>
+
+        </section>
+
+        <!-- ข้อมูลนักท่องเที่ยว -->
+        <section class="content-box">
+
+            <h2>ข้อมูลสำหรับนักท่องเที่ยว</h2>
+
+            <ul>
+                <li><b>สถานที่ตั้ง:</b> ตำบลแก่งโสภา อำเภอวังทอง จังหวัดพิษณุโลก</li>
+
+                <li><b>ประเภท:</b> แหล่งท่องเที่ยวทางธรรมชาติ</li>
+
+                <li><b>จุดเด่น:</b> สายน้ำ แก่งหิน และสะพานแขวน</li>
+
+                <li><b>กิจกรรม:</b> ชมวิว ถ่ายภาพ พักผ่อน และล่องแก่งลำน้ำเข็ก</li>
+
+                <li><b>การเดินทาง:</b> ใช้ทางหลวงหมายเลข 12 สายพิษณุโลก-หล่มสัก ถึงบริเวณกิโลเมตรที่ 45</li>
+
+                <li><b>ข้อควรระวัง:</b> ควรระมัดระวังกระแสน้ำและโขดหินที่ลื่น โดยเฉพาะในช่วงฤดูฝน</li>
+            </ul>
+
+            <center>
+                <a href="index.html" class="back">← กลับหน้าหลัก</a>
+            </center>
+
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้าย -->
+    <footer>
+        <p>🌿 Phitsanulok Travel</p>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวจังหวัดพิษณุโลก</p>
+    </footer>
+
+</body>
+</html>
