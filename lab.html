@@ -1,0 +1,368 @@
+
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>วัดพระศรีรัตนมหาธาตุวรมหาวิหาร | Phitsanulok Travel</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Sarabun", "Tahoma", sans-serif;
+            background-color: #f5f7f5;
+            color: #333;
+            line-height: 1.8;
+        }
+
+        /* แถบเมนูด้านบน */
+        header {
+            background-color: #145c45;
+            color: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f4b13e;
+        }
+
+        /* ส่วนหัวหน้าเว็บ */
+        .hero {
+            background: linear-gradient(
+                rgba(0, 0, 0, 0.55),
+                rgba(0, 0, 0, 0.55)
+            ), url("o.jpg");
+
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 18px;
+        }
+
+        /* เนื้อหาหลัก */
+        .container {
+            max-width: 1100px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .content-box {
+            background: white;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #145c45;
+            font-size: 25px;
+            margin-bottom: 15px;
+            border-left: 5px solid #e8a32e;
+            padding-left: 15px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* รูปภาพหลัก */
+        .main-image {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .main-image img {
+            width: 80%;
+            max-width: 700px;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        /* แกลเลอรีรูปภาพ */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+            margin: 20px 0;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.03);
+        }
+
+        /* รายการสถานที่ */
+        ul {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        li b {
+            color: #145c45;
+        }
+
+        /* ปุ่มกลับ */
+        .back {
+            display: inline-block;
+            background: #e8a32e;
+            color: #222;
+            text-decoration: none;
+            padding: 10px 25px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
+
+        .back:hover {
+            background: #145c45;
+            color: white;
+        }
+
+        /* ส่วนท้าย */
+        footer {
+            background: #145c45;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        /* รองรับโทรศัพท์ */
+        @media (max-width: 768px) {
+            header {
+                justify-content: center;
+                text-align: center;
+                gap: 10px;
+            }
+
+            nav a {
+                margin: 5px;
+                display: inline-block;
+            }
+
+            .hero h1 {
+                font-size: 26px;
+            }
+
+            .gallery {
+                grid-template-columns: 1fr;
+            }
+
+            .main-image img {
+                width: 100%;
+                height: auto;
+            }
+
+            .content-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- เมนูด้านบน -->
+    <header>
+        <div class="logo">🌿 Phitsanulok Travel</div>
+
+        <nav>
+            <a href="index.html">หน้าแรก</a>
+            <a href="index.html#places">สถานที่ท่องเที่ยว</a>
+            <a href="index.html#about">เกี่ยวกับเรา</a>
+        </nav>
+    </header>
+
+    <!-- ส่วนหัว -->
+    <section class="hero">
+        <div>
+            <h1>วัดพระศรีรัตนมหาธาตุวรมหาวิหาร</h1>
+            <p>สัมผัสความงดงามของพระพุทธศิลป์และประวัติศาสตร์เมืองพิษณุโลก</p>
+        </div>
+    </section>
+
+    <main class="container">
+
+        <!-- แนะนำสถานที่ -->
+        <section class="content-box">
+
+            <div class="main-image">
+                <img src="o.jpg" alt="วัดพระศรีรัตนมหาธาตุวรมหาวิหาร">
+            </div>
+
+            <h2>แนะนำสถานที่ท่องเที่ยว</h2>
+
+            <p>
+                วัดพระศรีรัตนมหาธาตุวรมหาวิหาร หรือที่ชาวพิษณุโลกเรียกกันว่า
+                วัดใหญ่ เป็นวัดสำคัญและเป็นสถานที่ท่องเที่ยวที่มีชื่อเสียงของจังหวัดพิษณุโลก
+                มีประวัติความเป็นมายาวนาน และเป็นที่ประดิษฐานพระพุทธชินราช
+                พระพุทธรูปศักดิ์สิทธิ์ที่มีความงดงามและเป็นที่เคารพสักการะของประชาชนทั่วประเทศ
+            </p>
+
+            <p>
+                วัดแห่งนี้มีสถาปัตยกรรมไทยที่สวยงาม ภายในวัดมีพระวิหารและสิ่งก่อสร้าง
+                ที่มีคุณค่าทางประวัติศาสตร์ เหมาะสำหรับผู้ที่สนใจศาสนา
+                ศิลปวัฒนธรรม และประวัติศาสตร์ไทย
+            </p>
+
+        </section>
+
+        <!-- ประวัติ -->
+        <section class="content-box">
+
+            <h2>ประวัติความเป็นมา</h2>
+
+            <p>
+                วัดพระศรีรัตนมหาธาตุวรมหาวิหาร หรือที่รู้จักกันในชื่อ วัดใหญ่
+                เป็นพระอารามหลวงชั้นเอก ชนิดวรมหาวิหาร ตั้งอยู่ริมแม่น้ำน่าน
+                ในอำเภอเมือง จังหวัดพิษณุโลก เป็นวัดเก่าแก่ที่มีความสำคัญ
+                ทางประวัติศาสตร์ ศาสนา และวัฒนธรรมของประเทศไทย
+            </p>
+
+            <p>
+                วัดแห่งนี้มีประวัติความเป็นมายาวนานตั้งแต่สมัยสุโขทัย
+                และได้รับการบูรณะต่อเนื่องในหลายยุคสมัย
+                จนกลายเป็นศูนย์รวมจิตใจของชาวพิษณุโลก
+                และพุทธศาสนิกชนจากทั่วประเทศ
+            </p>
+
+        </section>
+
+        <!-- พระพุทธชินราช -->
+        <section class="content-box">
+
+            <h2>พระพุทธชินราช สิ่งศักดิ์สิทธิ์คู่บ้านคู่เมือง</h2>
+
+            <div class="main-image">
+                <img src="o.jpg" alt="พระพุทธชินราช">
+            </div>
+
+            <p>
+                พระพุทธชินราชเป็นพระพุทธรูปปางมารวิชัยที่มีชื่อเสียง
+                และได้รับการยกย่องว่ามีพุทธศิลป์งดงามมากองค์หนึ่งของประเทศไทย
+                สร้างขึ้นในสมัยสุโขทัย มีลักษณะเด่นคือพระพักตร์อิ่มเอิบ
+                พระวรกายได้สัดส่วน และมีซุ้มเรือนแก้วลวดลายวิจิตรสวยงาม
+            </p>
+
+            <p>
+                ประชาชนจำนวนมากเดินทางมาสักการะเพื่อความเป็นสิริมงคล
+                ขอพร และแสดงความเคารพต่อพระพุทธศาสนา
+                พระพุทธชินราชจึงเป็นสัญลักษณ์สำคัญของจังหวัดพิษณุโลก
+            </p>
+
+        </section>
+
+        <!-- สถาปัตยกรรม -->
+        <section class="content-box">
+
+            <h2>สถาปัตยกรรมและศิลปกรรมภายในวัด</h2>
+
+            <p>
+                ภายในวัดมีสิ่งก่อสร้างและงานศิลปกรรมที่สะท้อนถึง
+                ความรุ่งเรืองของศิลปะไทยในอดีต
+            </p>
+
+            <div class="gallery">
+                <img src="h.jpg" alt="สถาปัตยกรรมภายในวัด">
+                <img src="m.jpg" alt="พระวิหารภายในวัด">
+                <img src="q.jpg" alt="ศิลปกรรมภายในวัด">
+            </div>
+
+            <ul>
+                <li><b>พระปรางค์ประธาน</b> เป็นโบราณสถานที่มีรูปแบบสถาปัตยกรรมที่โดดเด่น</li>
+
+                <li><b>พระวิหารพระพุทธชินราช</b> เป็นอาคารสำคัญที่ประดิษฐานพระพุทธชินราช</li>
+
+                <li><b>บานประตูประดับมุก</b> เป็นงานช่างฝีมือที่มีความประณีตและสวยงาม</li>
+
+                <li><b>เจดีย์และพระพุทธรูปโบราณ</b> แสดงถึงความศรัทธาและประวัติศาสตร์ของพระพุทธศาสนา</li>
+            </ul>
+
+        </section>
+
+        <!-- ความสำคัญ -->
+        <section class="content-box">
+
+            <h2>ความสำคัญต่อจังหวัดพิษณุโลก</h2>
+
+            <p>
+                วัดพระศรีรัตนมหาธาตุวรมหาวิหารไม่ได้เป็นเพียงสถานที่ประกอบศาสนกิจเท่านั้น
+                แต่ยังเป็นแหล่งท่องเที่ยวทางวัฒนธรรมที่ช่วยส่งเสริมเศรษฐกิจ
+                ของจังหวัดพิษณุโลก นักท่องเที่ยวที่เดินทางมาเยือนยังช่วยสร้างรายได้
+                ให้แก่ร้านค้า ร้านอาหาร และธุรกิจในบริเวณใกล้เคียง
+            </p>
+
+            <p>
+                นอกจากนี้ วัดยังเป็นสถานที่จัดกิจกรรมทางศาสนาและประเพณีสำคัญ
+                เช่น วันวิสาขบูชา วันมาฆบูชา และวันสำคัญทางพระพุทธศาสนาอื่น ๆ
+            </p>
+
+            <center>
+                <a href="index.html" class="back">← กลับหน้าหลัก</a>
+            </center>
+
+        </section>
+
+    </main>
+
+    <!-- ส่วนท้าย -->
+    <footer>
+        <p>🌿 Phitsanulok Travel</p>
+        <p>เว็บไซต์แนะนำสถานที่ท่องเที่ยวจังหวัดพิษณุโลก</p>
+    </footer>
+
+</body>
+</html>
+
+
